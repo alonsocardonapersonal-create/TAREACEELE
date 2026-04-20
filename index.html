@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Limpieza Publca</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistema de Limpieza Publica</h1>
+            <p>Equipo 3</p>
+        </header>
+
+        <div class="form-container">
+            <section class="seccion">
+                <h2>INFORMACION GENERAL</h2>
+                <div class="fila">
+                    <div class="campo">
+                        <label id="Label_Folio">Folio</label>
+                        <input type="text" id="Input_Folio" readonly>
+                    </div>
+                    <div class="campo">
+                        <label id="Label_FechaOrden">Fecha de orden</label>
+                        <input type="date" id="Input_FechaOrden">
+                    </div>
+                    <div class="campo">
+                        <label id="Label_FechaCaptura">Fecha de Captura</label>
+                        <input type="text" id="Input_FechaCaptura" readonly>
+                    </div>
+                    <div class="campo">
+                        <label id="Label_Turno">Turno</label>
+                        <select id="Input_Turno">
+                            <option value="">Seleccionar</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="fila">
+                    <div class="campo">
+                        <label id="Label_Chofer">Chofer</label>
+                        <select id="Input_Chofer">
+                            <option value="">Seleccionar chofer</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label id="Label_Ruta">Ruta</label>
+                        <select id="Input_Ruta">
+                            <option value="">Seleccionar ruta</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label id="Label_Cantidad">Cantidad</label>
+                        <input type="number" id="Input_Cantidad" placeholder="0">
+                    </div>
+                    <div class="campo">
+                        <label id="Label_RutaTerminada">Ruta Terminada %</label>
+                        <input type="number" id="Input_RutaTerminada" placeholder="0">
+                    </div>
+                </div>
+                <div class="fila">
+                    <div class="campo">
+                        <label id="Label_Comentarios">Comentarios</label>
+                        <textarea id="Input_Comentarios" rows="3"></textarea>
+                    </div>
+                    <div class="campo">
+                        <label id="Label_Usuario">Usuario</label>
+                        <input type="text" id="Input_Usuario" readonly>
+                    </div>
+                </div>
+            </section>
+
+            <div class="fila-secciones">
+                <section class="seccion seccion-izq">
+                    <h2>DATOS DEL VEHICULO</h2>
+                    <div class="fila">
+                        <div class="campo">
+                            <label id="Label_TipoUnidad">Tipo de Unidad</label>
+                            <select id="Input_TipoUnidad">
+                                <option value="">Seleccionar tipo</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label id="Label_NoUnidad">No. Unidad</label>
+                            <select id="Input_NoUnidad">
+                                <option value="">Seleccionar unidad</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                            <label id="Label_KmSalir">Km Salir</label>
+                            <input type="number" id="Input_KmSalir" placeholder="0">
+                        </div>
+                        <div class="campo">
+                            <label id="Label_KmEntrar">Km Entrar</label>
+                            <input type="number" id="Input_KmEntrar" placeholder="0">
+                        </div>
+                        <div class="campo">
+                            <label id="Label_KmRecorridos">Km Recorridos</label>
+                            <input type="number" id="Input_KmRecorridos" readonly>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                            <label id="Label_DiselInicio">Disel Inicio</label>
+                            <input type="number" id="Input_DiselInicio" placeholder="0">
+                        </div>
+                        <div class="campo">
+                            <label id="Label_DiselFinal">Disel Final</label>
+                            <input type="number" id="Input_DiselFinal" placeholder="0">
+                        </div>
+                        <div class="campo">
+                            <label id="Label_TotalDisel">Total Disel</label>
+                            <input type="number" id="Input_TotalDisel" readonly>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                            <label id="Label_DiselCargado">Disel Cargado</label>
+                            <input type="number" id="Input_DiselCargado" placeholder="0">
+                        </div>
+                        <div class="campo">
+                            <label id="Label_Despachador">Despachador</label>
+                            <select id="Input_Despachador">
+                                <option value="">Seleccionar despachador</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="seccion seccion-der">
+                    <h2>PRODUCTIVIDAD</h2>
+                    <div class="campo">
+                        <label id="Label_KilosRecogidos">Kilos Recogidos</label>
+                        <input type="number" id="Input_KilosRecogidos" placeholder="0">
+                    </div>
+                    <div class="campo">
+                        <label id="Label_Puches">Num. Puches</label>
+                        <input type="number" id="Input_Puches" placeholder="0">
+                    </div>
+
+                    <h2>RESUMEN</h2>
+                    <div class="fila">
+                        <div class="campo">
+                            <label id="Label_Ano">Ano</label>
+                            <input type="number" id="Input_Ano" readonly>
+                        </div>
+                        <div class="campo">
+                            <label id="Label_Mes">Mes</label>
+                            <input type="number" id="Input_Mes" readonly>
+                        </div>
+                        <div class="campo">
+                            <label id="Label_Dia">Dia</label>
+                            <input type="number" id="Input_Dia" readonly>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                            <label id="Label_Suma">Suma</label>
+                            <input type="number" id="Input_Suma" readonly>
+                        </div>
+                        <div class="campo">
+                            <label id="Label_Colonias">Colonias</label>
+                            <input type="number" id="Input_Colonias" readonly>
+                        </div>
+                        <div class="campo">
+                            <label id="Label_Efectividad">Efectividad</label>
+                            <input type="number" id="Input_Efectividad" readonly>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="seccion">
+                <h2>REGISTROS DE COLONIAS</h2>
+                <table id="Tabla_Colonias">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Colonia</th>
+                            <th>Porcentaje</th>
+                            <th>Habitantes</th>
+                        </tr>
+                    </thead>
+                    <tbody id="Cuerpo_Colonias">
+                    </tbody>
+                </table>
+            </section>
+
+            <button class="boton-guardar" id="Boton_Guardar">Guardar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
